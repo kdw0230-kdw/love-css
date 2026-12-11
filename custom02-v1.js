@@ -18,7 +18,7 @@ $(document).ready(function(){
       console.log("1111");
     if(vdsBack){
       console.log("1234");
-      vdsBack.src='https://cdn.jsdelivr.net/gh/kdw0230-kdw/love-css@main/love_main_bg.mp4';
+      vdsBack.src='https://cdn.jsdelivr.net/gh/kdw0230-kdw/love-css@main/love_main_bg2.mp4';
       document.getElementById('vdBack').load();
     }
 });
